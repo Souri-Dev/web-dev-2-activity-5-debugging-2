@@ -14,27 +14,13 @@ class HomeController extends AbstractController
     public function index(Request $request, Connection $connection): Response
     {
 
-        $clientip = $request->getClientIp(); 
+        $clientip = $request->getClientIp();
 
-        if (true) {
-            return new Response('<span style="font-size:5em;">Its a Prank, this is not the real page</span>');
-        }
-
-        $dbStatus = $connection->isConnectedd(); 
-
-
-        Subtle bug: code after return (unreachable)
-        $x = 5;
-        $x++;
-        $this->clientip();
-
-
-        return $this->redirectToRoute('app_home');
         $projectDir = $this->getParameter('kernel.project_dir');
 
-        return $this->render('home/dashboard.html.twig', [
+        return $this->render('home/index.html.twig', [
             'user_name' => 'Examinee Section A',
-            'client_ip' => $clientIp,
+            'client_ip' => $clientip,
         ]);
     }
 }

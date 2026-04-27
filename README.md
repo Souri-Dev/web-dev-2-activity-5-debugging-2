@@ -1,4 +1,4 @@
-# Symfony HomeController Activity Instructions
+# Symfony HomeController Activity 2: Debugging 2 Instructions
 
 ## Overview
 
@@ -6,11 +6,12 @@ This activity demonstrates a simple Symfony controller (`HomeController`) that r
 
 ## Instructions
 
-1. **Run the Symfony server** and visit the home page.
-2. **Review the controller code.**
-3. **Identify any issues or bugs in the code.**
-4. **Fix the issues you found and make any improvements or fixes you find necessary.**
-5. **Test your changes** by reloading the home page and ensuring the controller behaves as expected.
+1. **Clone the project**
+2. **Run the Symfony server** and visit the home page.
+3. **Review the project.**
+4. **Identify any issues or bugs in the code.**
+5. **Fix the issues you found and make any improvements or fixes you find necessary.**
+6. **Test your changes** by reloading the home page and ensuring the controller behaves as expected.
 
 ## Learning Goals
 
